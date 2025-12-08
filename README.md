@@ -1,4 +1,4 @@
-**🎮 Rock–Paper–Scissors (Interactive Game)**
+🎮 Rock–Paper–Scissors (Interactive Game)
 
 A fun and simple Rock–Paper–Scissors game built using HTML, CSS, and JavaScript.
 This project includes auto-play, restart, and quick keyboard controls —
