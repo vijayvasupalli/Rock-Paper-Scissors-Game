@@ -20,7 +20,7 @@ Press R for Rock, P for Paper, and S for Scissors!
 
 - HTML5
 - CSS3
-- JavaScript (vanilla)
+- JavaScript
 
 ---
 
@@ -42,11 +42,3 @@ Press R for Rock, P for Paper, and S for Scissors!
 
 ---
 
-**🔮 Future Ideas**
-
-- Sound effects
-- Animations
-- Score saving
-- Dark mode
-
----
