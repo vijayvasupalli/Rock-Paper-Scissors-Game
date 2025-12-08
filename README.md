@@ -1,4 +1,4 @@
-🎮 Rock–Paper–Scissors (Interactive Game)
+**🎮 Rock–Paper–Scissors (Interactive Game)**
 
 A fun and simple Rock–Paper–Scissors game built using HTML, CSS, and JavaScript.
 This project includes auto-play, restart, and quick keyboard controls —
@@ -6,7 +6,7 @@ Press R for Rock, P for Paper, and S for Scissors!
 
 ---
 
-✨ Features
+**✨ Features**
 
 - 🎲 Classic Rock–Paper–Scissors gameplay
 - ⚡ Quick keyboard shortcuts (R / P / S)
@@ -16,7 +16,7 @@ Press R for Rock, P for Paper, and S for Scissors!
 
 ---
 
-🛠️ Tech Stack
+**🛠️ Tech Stack**
 
 - HTML5
 - CSS3
@@ -24,7 +24,7 @@ Press R for Rock, P for Paper, and S for Scissors!
 
 ---
 
-📂 Folder Structure
+**📂 Folder Structure**
 
 /
 ├── index.html
@@ -33,7 +33,7 @@ Press R for Rock, P for Paper, and S for Scissors!
 
 ---
 
-🚀 How to Play
+**🚀 How to Play**
 
 1. Open the project in your browser.
 2. Click buttons or press R, P, S to make your move.
@@ -42,7 +42,7 @@ Press R for Rock, P for Paper, and S for Scissors!
 
 ---
 
-🔮 Future Ideas
+**🔮 Future Ideas**
 
 - Sound effects
 - Animations
