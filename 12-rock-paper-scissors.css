@@ -1,0 +1,102 @@
+body{
+      background-color:rgb(25,25,25) ;
+      color:white;
+      font-family:Arial;
+      height:2000px;
+    }
+    .title{
+      font-weight:bold;
+      font-size:30px;
+    }
+    .rock-button ,.paper-button,.scissors-button,.move-icon{
+      height:40px;
+      border-width:1px;
+    }
+    .rock-button ,.paper-button,.scissors-button{
+      border-color:white;
+      border-radius:60px;
+      border-width:3px;
+      height:120px;
+      width:120px;
+      background-color:transparent;
+      border-style:solid;
+      margin-right:10px;
+      cursor:pointer;
+    }
+    .result{
+      font-weight:bold;
+      font-size:25px;
+      margin-top:10px;
+    }
+    .score{
+      margin-top:60px;
+    }
+    .reset-score-button {
+      border:none;
+      font-size:8px 15px;
+      padding:8px 15px;
+      font-family:Arial;
+      cursor:pointer;
+      font-weight:bold;
+      border-radius:20px;
+      background-color: rgb(37, 99, 214);
+      color:white;
+    }
+    .reset-score-button:active{
+      color:black;
+      background-color: white;
+    }
+    .js-result,.score{
+      font-weight:bold;
+      font-size:20px;
+    }
+    .auto-play-button{
+      border:none;
+      font-size:8px 15px;
+      padding:8px 15px;
+      font-family:Arial;
+      cursor:pointer;
+      font-weight:bold;
+      border-radius:20px;
+      margin-left:20px;
+      background-color: rgb(37, 99, 214);
+      color:white;
+    }
+  .stop-play-class{
+    background-color: white;
+    color:black;
+  }
+  .reset-check{
+    color:white;
+    display:inline-block;
+    height:30px;
+    padding-left:10px;
+    padding-top:10px;
+    padding-bottom:5px;
+    font-family:Arial;
+    padding-right:10px;
+    font-size:17px;
+    border-style:solid;
+    border-width:1px;
+    border-color:rgb(64, 64, 32);
+    border-radius:10px;
+    margin-top:30px;
+  }
+
+  
+  .yes-class,.no-class{
+    background-color: white;
+    color:black;
+    width:50px;
+    border:none;
+    font-weight:bold;
+    border-width:1px;
+    margin-left:10px;
+    border-radius:3px;
+  }
+
+  .yes-class:hover,.no-class:hover{
+    background-color: rgb(78, 145, 26);
+    color:white;
+  }
+  
